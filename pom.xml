@@ -41,7 +41,7 @@
     <jackson.jr.version>2.20.1</jackson.jr.version>
     <commons.logging.version>1.2</commons.logging.version>
     <akeyless.cloudid.version>v0.1.2</akeyless.cloudid.version>
-    <maven.shade.plugin.version>3.6.0</maven.shade.plugin.version>
+    <maven.shade.plugin.version>3.6.2</maven.shade.plugin.version>
     <!-- Default: fat JAR for ServiceNow MID (Jackson + cloudid). Use -Pthin to skip. -->
     <shade.skip>false</shade.skip>
   </properties>
