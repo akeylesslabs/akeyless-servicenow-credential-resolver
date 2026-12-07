@@ -38,7 +38,7 @@
     <maven.compiler.target>17</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <junit.version>4.13.2</junit.version>
-    <jackson.jr.version>2.20.1</jackson.jr.version>
+    <jackson.jr.version>2.23.0</jackson.jr.version>
     <commons.logging.version>1.2</commons.logging.version>
     <akeyless.cloudid.version>v0.1.2</akeyless.cloudid.version>
     <maven.shade.plugin.version>3.6.0</maven.shade.plugin.version>
